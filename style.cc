@@ -70,7 +70,12 @@ section{
     font-size:38px;
     margin-bottom:20px;
 }
-
+.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin-bottom:20px;
+  overflow-wrap:break-word;
+}
 .hero p{
     font-size:20px;
     max-width:700px;
