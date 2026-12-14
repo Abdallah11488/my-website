@@ -111,79 +111,66 @@ section{
     padding:10px;
     font-weight:bold;
     font-size:18px;
-} 
-/* Modern personal website design */
+/* Abdullah - New Elegant Design */
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #263445;
-    line-height: 1.8;
-    margin: 0;
+  background: #f4f3ef !important;
+  color: #243247 !important;
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
 }
 
 header {
-    background: linear-gradient(135deg, #102a43, #176b87);
-    color: white;
-    padding: 35px 20px;
-    text-align: center;
-    border-radius: 0 0 25px 25px;
-}
-
-.profile {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid white;
-    box-shadow: 0 5px 20px #0002;
-}
-
-nav {
-    text-align: center;
-    padding: 15px;
-    background: white;
-}
-
-nav a {
-    color: #176b87;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 8px;
-}
-
-section, article {
-    background: white;
-    margin: 20px auto;
-    padding: 22px;
-    border-radius: 16px;
-    max-width: 900px;
-    box-shadow: 0 4px 15px #0000000c;
+  background: #10243a !important;
+  color: white !important;
+  padding: 45px 20px !important;
+  border-bottom: 4px solid #c9a45c;
 }
 
 h1, h2, h3 {
-    color: #176b87;
+  color: #b18a43 !important;
 }
 
-a {
-    transition: 0.3s;
+.profile {
+  width: 155px !important;
+  height: 155px !important;
+  object-fit: cover;
+  border-radius: 50% !important;
+  border: 4px solid #c9a45c !important;
+}
+
+section, article {
+  background: white !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+  margin: 20px auto !important;
+  box-shadow: 0 5px 20px rgba(16,36,58,.08);
+}
+
+nav {
+  background: #10243a !important;
+  padding: 15px !important;
+}
+
+nav a {
+  color: white !important;
+  text-decoration: none;
+  margin: 10px;
 }
 
 a:hover {
-    color: #d49b36;
+  color: #c9a45c !important;
 }
 
-img {
-    max-width: 100%;
+footer {
+  background: #10243a !important;
+  color: white !important;
+  padding: 25px;
+  text-align: center;
 }
 
-@media (max-width: 600px) {
-    section, article {
-        margin: 12px;
-        padding: 16px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
+@media(max-width:600px) {
+  section, article {
+    margin: 12px !important;
+    padding: 17px !important;
+  }
 }
