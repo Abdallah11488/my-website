@@ -174,3 +174,111 @@ footer {
     padding: 17px !important;
   }
 }
+/* ABDULLAH DHAWI - PREMIUM DESIGN */
+
+:root {
+  --navy: #10243a;
+  --gold: #c9a45c;
+  --cream: #f7f5ef;
+  --white: #ffffff;
+  --text: #263548;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream) !important;
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.9;
+}
+
+header {
+  background: linear-gradient(135deg, #10243a, #1c405b) !important;
+  color: white !important;
+  text-align: center;
+  padding: 55px 20px !important;
+  border-bottom: 5px solid var(--gold);
+}
+
+.profile {
+  width: 155px !important;
+  height: 155px !important;
+  object-fit: cover;
+  border-radius: 50% !important;
+  border: 4px solid var(--gold) !important;
+  box-shadow: 0 8px 25px #0003;
+}
+
+nav {
+  background: var(--navy) !important;
+  padding: 16px !important;
+  text-align: center;
+}
+
+nav a {
+  color: white !important;
+  text-decoration: none !important;
+  margin: 8px 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold) !important;
+}
+
+h1, h2, h3 {
+  color: var(--navy);
+}
+
+section, article {
+  background: white !important;
+  border-radius: 18px !important;
+  padding: 25px !important;
+  margin: 25px auto !important;
+  box-shadow: 0 5px 25px #10243a12;
+  max-width: 1000px;
+}
+
+button {
+  background: var(--gold);
+  color: var(--navy);
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  font-weight: bold;
+}
+
+a {
+  transition: 0.3s ease;
+}
+
+footer {
+  background: var(--navy) !important;
+  color: white !important;
+  text-align: center;
+  padding: 30px;
+  border-top: 4px solid var(--gold);
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 35px 15px !important;
+  }
+
+  section, article {
+    margin: 14px !important;
+    padding: 18px !important;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
