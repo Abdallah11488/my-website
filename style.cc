@@ -112,3 +112,78 @@ section{
     font-weight:bold;
     font-size:18px;
 } 
+/* Modern personal website design */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.8;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(135deg, #102a43, #176b87);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 5px 20px #0002;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background: white;
+}
+
+nav a {
+    color: #176b87;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+}
+
+section, article {
+    background: white;
+    margin: 20px auto;
+    padding: 22px;
+    border-radius: 16px;
+    max-width: 900px;
+    box-shadow: 0 4px 15px #0000000c;
+}
+
+h1, h2, h3 {
+    color: #176b87;
+}
+
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #d49b36;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+    section, article {
+        margin: 12px;
+        padding: 16px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
